@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: H-Codex plugin source
+    url: https://github.com/hackus/H-Codex
+    about: Maintainers can access the private source repository here.
