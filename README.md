@@ -28,3 +28,7 @@ Do not use this repository for issues in Codex itself. Report Codex product issu
 ## Source Code
 
 The H-Codex source repository is currently private. This public tracker intentionally contains no plugin source code, credentials, signing material, or Marketplace secrets.
+
+## License
+
+Use of the plugin is governed by the [H-Codex Plugin License](PLUGIN-LICENSE.md).
